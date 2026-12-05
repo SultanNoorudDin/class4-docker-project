@@ -1,4 +1,4 @@
-```markdown
+
 # Containerizing & Deploying a Flask App on AWS EC2
 
 Hands-on deployment of a Python Flask web application (`flask-app:1.0`) inside a Docker container on an Ubuntu AWS EC2 instance (`ec2-32-237-96-206.ap-southeast-2.compute.amazonaws.com`), running alongside an existing Nginx container (`web` on port `8080`)[cite: 2, 3].
